@@ -40,3 +40,5 @@ course_thumbnails
 
 allure*
 majd.kassem.business.code-workspace
+# Git history rewrite leftovers
+.git-rewrite/
